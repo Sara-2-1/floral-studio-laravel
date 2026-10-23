@@ -8,7 +8,7 @@
                 <h5 class="fw-bold text-dark mb-4 text-center">تعديل مجموعة الأصناف</h5>
 <form action="{{ route('admin.groups.update', $item->id) }}" method="POST">
     @csrf
-    @method('PUT')                 
+    @method('PUT')                    @csrf
                     <input type="hidden" name="id" value="{{ $item->id }}">
                     <div class="mb-3">
                         <label class="form-label small fw-bold">اسم المجموعة</label>
